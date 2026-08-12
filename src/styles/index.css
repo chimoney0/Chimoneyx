@@ -1,0 +1,6 @@
+/* import core styles */
+@import './design-tokens.css';
+@import './globals.css';
+@import './theme.css';
+@import './fonts.css';
+@import './animations.css';
